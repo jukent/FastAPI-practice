@@ -1,0 +1,6 @@
+fasatapi
+uvicorn
+pydantic
+xarray
+cfgrib
+cdsapi
